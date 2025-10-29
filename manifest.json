@@ -1,0 +1,24 @@
+{
+  "short_name": "Pro Kids AC",
+  "name": "PRO KIDS Academy",
+  "icons": [
+    {
+      "src": "https://i.postimg.cc/m2YGjnDD/logo.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://i.postimg.cc/m2YGjnDD/logo.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#FF9800",
+  "background_color": "#1A1A2E",
+  "description": "A web application for the PRO KIDS Academy, showcasing player information, schedules, and news."
+}
